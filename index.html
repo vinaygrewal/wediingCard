@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kirti &amp; Atul — Wedding Invitation · 9th February 2027</title>
+  <meta
+    name="description"
+    content="You are cordially invited to celebrate two souls, one timeless journey. Wedding ceremony of Kirti &amp; Atul on Tuesday, 9th February 2027 at Singhasan Banquet Hall, Rohtak."
+  />
+  <meta name="theme-color" content="#1f2a33" />
+
+  <!-- Open Graph / WhatsApp Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kirtimarriage-ebef9.web.app/" />
+  <meta property="og:site_name" content="Kirti Weds Atul" />
+  <meta property="og:title" content="Kirti Weds Atul" />
+  <meta
+    property="og:description"
+    content="You are cordially invited to celebrate two souls, one timeless journey."
+  />
+  <meta property="og:image" content="https://kirtimarriage-ebef9.web.app/assets/images/og-share.jpg" />
+  <meta property="og:image:secure_url" content="https://kirtimarriage-ebef9.web.app/assets/images/og-share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kirti &amp; Atul — Wedding Invitation Crest" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kirti Weds Atul" />
+  <meta
+    name="twitter:description"
+    content="You are cordially invited to celebrate two souls, one timeless journey."
+  />
+  <meta name="twitter:image" content="https://kirtimarriage-ebef9.web.app/assets/images/og-share.jpg" />
+
+  <!-- Favicon & App Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Fonts: Quattrocento (exact invitation body font) + Cormorant Garamond & Great Vibes (display & calligraphic accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Quattrocento:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=3" />
+
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "znpoi6bdx8");
+  </script>
+</head>
+<body>
+  <!-- Persistent Ambient Music Toggle -->
+  <button
+    id="audioToggle"
+    class="audio-btn"
+    type="button"
+    aria-label="Play music"
+    aria-pressed="false"
+    title="Toggle wedding music"
+  >
+    <svg class="audio-icon audio-icon--muted" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 17.5V6.5l10-2v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="6.5" cy="17.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+      <circle cx="16.5" cy="14.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+      <line x1="3" y1="3" x2="21" y2="21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+    </svg>
+    <svg class="audio-icon audio-icon--playing" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 17.5V6.5l10-2v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="6.5" cy="17.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+      <circle cx="16.5" cy="14.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6" />
+    </svg>
+    <span class="audio-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Intro Envelope Splash Screen -->
+  <div id="introOverlay" class="intro" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
+    <div class="intro-stage">
+      <img
+        src="assets/images/envelope.jpg"
+        alt="Floral watercolor wedding invitation envelope sealed with a gold wax seal"
+        class="intro-bg"
+      />
+      <div class="intro-flap-sheen" aria-hidden="true"></div>
+      <div class="intro-seal-monogram" aria-hidden="true">K &amp; A</div>
+      <button id="openInviteBtn" class="intro-pill" type="button">
+        <span class="intro-dot" aria-hidden="true"></span>
+        <span>Tap to open</span>
+      </button>
+    </div>
+    <div id="introBloom" class="intro-bloom" aria-hidden="true"></div>
+  </div>
+
+  <!-- Main 9:16 Centered Story Column -->
+  <main id="storyColumn" class="story-column">
+    <!-- SCENE 1: The Palace Doors -->
+    <section id="scene-door" class="scene scene--door" aria-label="The palace doors">
+      <div class="stage">
+        <img src="assets/images/scene1-doors.jpg" alt="Carved sandstone Mughal archway opening to a sunlit garden palace courtyard" class="stage-bg scene1-bg" />
+
+        <!-- Add-on 1: Parting Carved Jali Palace Doors & Sunburst -->
+        <div class="palace-portal" aria-hidden="true">
+          <div class="door-sunburst"></div>
+          <div class="door-wing door-wing--left">
+            <svg viewBox="0 0 260 760" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="woodLeft" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#6e4b30" />
+                  <stop offset="65%" stop-color="#8b623f" />
+                  <stop offset="100%" stop-color="#5d3d24" />
+                </linearGradient>
+                <pattern id="jaliPatL" width="36" height="36" patternUnits="userSpaceOnUse">
+                  <path d="M18 2 L34 18 L18 34 L2 18 Z" fill="none" stroke="#d9b46e" stroke-width="1.5" opacity="0.72" />
+                  <circle cx="18" cy="18" r="4.5" fill="none" stroke="#e9cb8c" stroke-width="1.2" opacity="0.65" />
+                </pattern>
+              </defs>
+              <rect width="260" height="760" fill="url(#woodLeft)" />
+              <rect x="22" y="34" width="210" height="440" rx="8" fill="url(#jaliPatL)" stroke="#d9b46e" stroke-width="2.2" />
+              <rect x="22" y="500" width="210" height="220" rx="6" fill="#744f32" stroke="#d9b46e" stroke-width="2" />
+              <rect x="42" y="520" width="170" height="180" rx="4" fill="none" stroke="#c79e54" stroke-width="1.3" opacity="0.75" />
+              <circle cx="222" cy="430" r="10" fill="#e5c176" stroke="#5b3d22" stroke-width="2" />
+            </svg>
+          </div>
+          <div class="door-wing door-wing--right">
+            <svg viewBox="0 0 260 760" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="woodRight" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#5d3d24" />
+                  <stop offset="35%" stop-color="#8b623f" />
+                  <stop offset="100%" stop-color="#6e4b30" />
+                </linearGradient>
+                <pattern id="jaliPatR" width="36" height="36" patternUnits="userSpaceOnUse">
+                  <path d="M18 2 L34 18 L18 34 L2 18 Z" fill="none" stroke="#d9b46e" stroke-width="1.5" opacity="0.72" />
+                  <circle cx="18" cy="18" r="4.5" fill="none" stroke="#e9cb8c" stroke-width="1.2" opacity="0.65" />
+                </pattern>
+              </defs>
+              <rect width="260" height="760" fill="url(#woodRight)" />
+              <rect x="28" y="34" width="210" height="440" rx="8" fill="url(#jaliPatR)" stroke="#d9b46e" stroke-width="2.2" />
+              <rect x="28" y="500" width="210" height="220" rx="6" fill="#744f32" stroke="#d9b46e" stroke-width="2" />
+              <rect x="48" y="520" width="170" height="180" rx="4" fill="none" stroke="#c79e54" stroke-width="1.3" opacity="0.75" />
+              <circle cx="38" cy="430" r="10" fill="#e5c176" stroke="#5b3d22" stroke-width="2" />
+            </svg>
+          </div>
+          <div class="door-seam"></div>
+        </div>
+
+        <div class="sunbeams" aria-hidden="true"></div>
+        <canvas class="motes-canvas" data-motes="gold" aria-hidden="true"></canvas>
+
+        <div class="scene1-header rv-fade">
+          <p class="eyebrow-gold">Shubh Vivah</p>
+          <h1 class="display-couple">Kirti <span class="amp">&amp;</span> Atul</h1>
+          <!-- <p class="date-subtitle">9th February 2027 · Rohtak</p> -->
+        </div>
+
+        <button id="replayDoorsBtn" class="replay-doors-btn" type="button" title="Replay palace doors entrance">
+          ↻ Replay entrance
+        </button>
+
+        <button class="scroll-cue" type="button" data-scroll-next="#scene-logo">
+          <span>Scroll to begin</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- SCENE 2: Palace Gallery Painting Canvas → Full-Screen Crest Zoom -->
+    <section id="scene-logo" class="scene scene--logo" aria-label="Kirti and Atul crest">
+      <div class="gallery-sticky">
+        <div class="gallery-wall">
+          <!-- Sunlit Palace Gallery Wall Backdrop (visible before zooming into canvas) -->
+          <div class="gallery-backdrop" aria-hidden="true">
+            <div class="gallery-arch-glow"></div>
+            <div class="gallery-moulding"></div>
+            <p class="gallery-plaque">Royal Gallery · Scroll or tap canvas to step closer</p>
+          </div>
+
+          <!-- Framed Painting Canvas that smoothly zooms to full-bleed Scene 2 -->
+          <div id="paintingCanvas" class="painting-canvas">
+            <div class="painting-frame" aria-hidden="true"></div>
+            <div class="stage painting-stage">
+              <img src="assets/images/scene2-crest.jpg" alt="Powder blue botanical watercolor crest with peacocks and golden floral wreath" class="stage-bg" />
+              <canvas class="petals-canvas" id="scene2Petals" aria-hidden="true"></canvas>
+
+              <div class="crest-inner rv-scale">
+                <div class="crest-monogram">
+                  <span class="crest-letter">K</span>
+                  <span class="crest-amp">&amp;</span>
+                  <span class="crest-letter">A</span>
+                </div>
+                <p class="crest-names">Kirti &amp; Atul</p>
+              </div>
+
+              <div class="scene2-lower rv-fade">
+                <div class="gold-ornament" aria-hidden="true">
+                  <span></span><i>✦</i><span></span>
+                </div>
+                <button
+                  id="copyHashtagBtn"
+                  class="hashtag-pill"
+                  type="button"
+                  aria-label="Copy the wedding hashtag #KirtiWedsAtul"
+                >
+                  <span>#KirtiWedsAtul</span>
+                  <small>Tap to copy</small>
+                </button>
+                <p class="scene2-caption">Two souls, one timeless journey</p>
+                <button
+                  id="showerCrestBtn"
+                  class="glass-pill glass-pill--rose"
+                  type="button"
+                >
+                  Shower petals over the crest
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 3: Formal Family Invitation (Autumn → Spring Morph) -->
+    <section id="scene-names" class="scene scene--names" aria-label="Formal wedding invitation">
+      <div class="stage">
+        <img src="assets/images/scene3-autumn.jpg" alt="Ivory botanical parchment with golden Ganesha emblem and warm autumn hills" class="stage-bg scene3-bg scene3-bg--autumn" />
+        <img id="scene3SpringBg" src="assets/images/scene3-spring.jpg" alt="" aria-hidden="true" class="stage-bg scene3-bg scene3-bg--spring" />
+        <canvas id="scene3SeasonCanvas" class="petals-canvas" aria-hidden="true"></canvas>
+
+        <div id="ganeshaAura" class="ganesha-aura" aria-hidden="true"></div>
+        <button
+          id="ganeshaBtn"
+          class="ganesha-hotspot"
+          type="button"
+          aria-label="Offer light to Shri Ganesha"
+          title="Tap to offer light to Shri Ganesha"
+        ></button>
+        <p id="ganeshaHint" class="ganesha-hint" aria-hidden="true">Tap Shri Ganesha for blessings</p>
+
+        <div class="invite-sheet">
+          <p class="mantra invite-stagger">|| Shri Ganeshaya Namah ||</p>
+
+          <p class="hosts-names invite-stagger">Smt. Ishwanti Devi <span class="plain-amp">&amp;</span> Shri Ram Mehar Sindhu</p>
+          <p class="invite-lead invite-stagger">
+            Request the pleasure of your company on the auspicious occasion of wedding ceremony of their beloved daughter
+          </p>
+
+          <div class="couple-block">
+            <h2 class="bride-name invite-stagger">Kirti</h2>
+            <p class="lineage invite-stagger">
+              (Granddaughter of Late Smt. Dharamvati Devi and Late Shri Deshraj Patwari )
+            </p>
+
+            <p class="weds-script invite-stagger">weds</p>
+
+            <h2 class="groom-name invite-stagger">Atul</h2>
+            <p class="lineage invite-stagger">
+              (Son of Late Smt. Kamlesh Devi and Shri Ramdhari Sangwan)
+            </p>
+          </div>
+        </div>
+
+        <button id="seasonMorphBtn" class="glass-pill glass-pill--ivory scene3-cta" type="button">
+          🌸 Bloom into Spring
+        </button>
+      </div>
+    </section>
+
+    <!-- SCENE 4: Save the Date & Interactive Gold-Foil Scratch Card -->
+    <section id="scene-scratch" class="scene scene--scratch" aria-label="Save the date">
+      <div class="stage stage--powder">
+        <img
+          id="scene4BgImg"
+          src="assets/images/scene4-jharokha.jpg?v=2"
+          alt="Powder blue sky and ivory Mughal jharokha pavilion draped with roses and wisteria"
+          class="stage-bg"
+        />
+
+        <canvas id="butterflyCanvas" class="butterfly-canvas" aria-hidden="true"></canvas>
+
+        <div class="scene4-header rv-fade">
+          <h2 class="save-title">Save the Date</h2>
+          <p class="save-subtitle">for the wedding of <span>Kirti &amp; Atul</span></p>
+        </div>
+
+        <!-- Arch Interior (Date + Countdown + Scratch Foil Overlay) -->
+        <div class="arch-portal">
+          <div class="arch-revealed">
+            <p class="arch-day">TUESDAY</p>
+            <p class="arch-num">9<sup>th</sup></p>
+            <p class="arch-month">February</p>
+            <p class="arch-year">2027</p>
+            <div class="arch-divider" aria-hidden="true"><span></span><i>♦</i><span></span></div>
+            <p class="arch-venue">Singhasan Banquet Hall, Rohtak</p>
+
+            <div
+              id="countdown"
+              class="countdown"
+              role="timer"
+              aria-live="polite"
+              data-target="2027-02-09T12:00:00+05:30"
+            >
+              <div class="cd-grid">
+                <div class="cd-box"><span id="cdDays">--</span><small>Days</small></div>
+                <div class="cd-box"><span id="cdHours">--</span><small>Hours</small></div>
+                <div class="cd-box"><span id="cdMins">--</span><small>Mins</small></div>
+                <div class="cd-box"><span id="cdSecs">--</span><small>Secs</small></div>
+              </div>
+              <p id="cdStatus" class="cd-status"></p>
+            </div>
+
+            <div id="calendarWrap" class="calendar-wrap">
+              <button
+                id="addToCalendarBtn"
+                class="glass-pill glass-pill--ivory scene4-calendar-btn"
+                type="button"
+                aria-expanded="false"
+                aria-controls="calendarMenu"
+              >
+                📅 Add to Calendar
+              </button>
+              <div id="calendarMenu" class="calendar-menu" role="menu" hidden>
+                <a
+                  class="calendar-option"
+                  role="menuitem"
+                  href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kirti+%26+Atul+%E2%80%94+Wedding+Ceremony&dates=20270209T053000Z/20270209T113000Z&location=Singhasan+Banquet+Hall%2C+Tilyar+Road%2C+Baba+Mastnath+Nagar%2C+Rohtak%2C+Haryana+124021&details=Reception+of+Barat%3A+11%3A00+AM+%7C+Lunch%3A+12%3A00+PM+%7C+Vidai%3A+05%3A00+PM%0A%0AInvitation%3A+https%3A%2F%2Fkirtimarriage-ebef9.web.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google Calendar
+                </a>
+                <button id="downloadIcsBtn" class="calendar-option" role="menuitem" type="button">
+                  Apple / Outlook
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Gold-Foil Scratch Surface -->
+          <div id="scratchWrapper" class="scratch-wrapper">
+            <canvas id="scratchCanvas" class="scratch-canvas" aria-label="Gold foil scratch card"></canvas>
+            <button id="revealDateBtn" class="reveal-btn" type="button">
+              Reveal the date
+            </button>
+          </div>
+        </div>
+
+        <!-- Royal Crimson & Gold Carpet connecting Scene 4 plinth into Scene 5 crimson canopy -->
+        <div class="scene4-carpet" aria-hidden="true">
+          <svg viewBox="0 0 1080 110" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="carpetCrimson" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#691525" />
+                <stop offset="32%" stop-color="#8f2136" />
+                <stop offset="78%" stop-color="#7c1a2d" />
+                <stop offset="100%" stop-color="#5d111f" />
+              </linearGradient>
+              <linearGradient id="carpetGoldTrim" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b8883e" />
+                <stop offset="50%" stop-color="#edd08e" />
+                <stop offset="100%" stop-color="#b8883e" />
+              </linearGradient>
+              <pattern id="carpetMotif" width="54" height="44" patternUnits="userSpaceOnUse">
+                <path d="M27 6 L37 22 L27 38 L17 22 Z" fill="none" stroke="#e4c481" stroke-width="1.3" opacity="0.42" />
+                <circle cx="27" cy="22" r="3" fill="#f3d68e" opacity="0.48" />
+                <circle cx="0" cy="22" r="2" fill="#e4c481" opacity="0.32" />
+                <circle cx="54" cy="22" r="2" fill="#e4c481" opacity="0.32" />
+              </pattern>
+            </defs>
+            <!-- Soft drop shadow on stone plinth -->
+            <path d="M220 12 L860 12 L1080 110 L0 110 Z" fill="rgba(42, 20, 18, 0.25)" />
+            <!-- Trapezoid perspective royal carpet -->
+            <path d="M236 16 L844 16 L1080 110 L0 110 Z" fill="url(#carpetCrimson)" />
+            <!-- Inner woven Mughal motif -->
+            <path d="M262 24 L818 24 L1030 100 L50 100 Z" fill="url(#carpetMotif)" />
+            <!-- Antique gold inner border lines -->
+            <path d="M250 20 L830 20 L1056 104 L24 104 Z" fill="none" stroke="url(#carpetGoldTrim)" stroke-width="2.4" opacity="0.88" />
+            <path d="M272 28 L808 28 L1012 96 L68 96 Z" fill="none" stroke="#e8ca86" stroke-width="1.2" opacity="0.6" />
+            <!-- Warm sunlit top highlight along step -->
+            <line x1="236" y1="16" x2="844" y2="16" stroke="#f6dfa8" stroke-width="2" opacity="0.72" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 5: Wedding Ceremony & Programme -->
+    <section id="scene-wedding" class="scene scene--wedding" aria-label="Wedding programme, 9th February 2027">
+      <div class="stage">
+        <img src="assets/images/scene5-wedding.jpg?v=3" alt="Starry royal courtyard with crimson canopy, chandeliers, sacred mandap fire, and bride and groom" class="stage-bg" />
+        <canvas id="scene5Canvas" class="petals-canvas" aria-hidden="true"></canvas>
+
+        <div class="mandap-glow" aria-hidden="true"></div>
+
+        <div class="scene5-card rv-fade">
+          <p class="script-champagne">Two Hearts, One Promise</p>
+          <h2 class="wedding-heading">Wedding Programme</h2>
+          <p class="wedding-date">Tuesday, 9th February 2027</p>
+
+          <ul class="programme-list">
+            <li>
+              <span class="prog-name">Reception of Barat</span>
+              <span class="prog-dots" aria-hidden="true"></span>
+              <span class="prog-time">11:00 AM</span>
+            </li>
+            <li>
+              <span class="prog-name">Lunch</span>
+              <span class="prog-dots" aria-hidden="true"></span>
+              <span class="prog-time">12:00 PM</span>
+            </li>
+            <li>
+              <span class="prog-name">Vidai</span>
+              <span class="prog-dots" aria-hidden="true"></span>
+              <span class="prog-time">05:00 PM</span>
+            </li>
+          </ul>
+
+          <p class="wedding-venue">Venue: Singhasan Banquet Hall, Rohtak</p>
+        </div>
+
+        <div class="scene5-actions">
+          <button id="mandapShowerBtn" class="glass-pill glass-pill--gold scene5-cta" type="button">
+            Tap to shower blessings
+          </button>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 6: Best Compliments, Little Stars & RSVP -->
+    <section id="scene-presence" class="scene scene--presence" aria-label="Best compliments and RSVP">
+      <div class="stage">
+        <img src="assets/images/scene6-fountain.jpg?v=3" alt="Pastel dawn Mughal garden courtyard with three-tier white marble fountain and reflection pool" class="stage-bg" />
+        <canvas id="fountainCanvas" class="fountain-canvas" aria-hidden="true"></canvas>
+
+        <div class="presence-card rv-fade">
+          <h2 class="presence-heading">With Best Compliments</h2>
+          <div class="compliments-list">
+            <p>Smt. Rajbala &amp; Shri Ramesh Chandra</p>
+            <p>Smt. Sunita Rani &amp; Shri Mandeep Sindhu</p>
+          </div>
+
+          <div class="little-stars-box">
+            <p class="stars-label">Little Stars</p>
+            <p class="stars-names">Keshav · Suvidit · Mridvika · Samar </p>
+          </div>
+
+          <p class="joy-quote">“You complete our joy with your presence”</p>
+
+          <div class="rsvp-badge">
+            <span>RSVP :</span>
+            <strong>All Sindhu Family</strong>
+          </div>
+        </div>
+
+        <!-- Mirrored Watercolor Rose & Wisteria Corner Bridge (Scene 6 bottom -> Scene 7 top) -->
+        <div class="scene6-floral-bridge" aria-hidden="true">
+          <img src="assets/images/scene7-blessings.jpg?v=3" alt="" class="scene6-bridge-img" />
+        </div>
+
+        <button id="fountainSplashBtn" class="glass-pill glass-pill--ivory scene6-cta" type="button">
+          Make the fountain splash
+        </button>
+      </div>
+    </section>
+
+    <!-- SCENE 7: Send Your Blessings -->
+    <section id="scene-blessings" class="scene scene--blessings" aria-label="Send your blessings">
+      <div class="stage">
+        <img src="assets/images/scene7-blessings.jpg?v=3" alt="Sunset Yamuna river ghat with glowing brass diyas, full moon halo, and corner roses" class="stage-bg" />
+        <canvas id="blessingsCanvas" class="petals-canvas" aria-hidden="true"></canvas>
+        <div id="riverDiyas" class="river-diyas" aria-hidden="true"></div>
+
+        <div class="moon-crest" aria-hidden="true">K &amp; A</div>
+
+        <div class="blessings-panel rv-fade">
+          <h2 class="blessings-heading">Send your Blessings</h2>
+          <p class="blessings-sub">Choose an offering to shower Kirti &amp; Atul</p>
+
+          <div class="offerings-arch" role="group" aria-label="Sacred wedding offerings">
+            <button class="offering-btn" type="button" data-offering="ashirwad">
+              <span class="offering-icon">🌾</span>
+              <span class="offering-name">Ashirwad</span>
+            </button>
+            <button class="offering-btn" type="button" data-offering="prem">
+              <span class="offering-icon">🌹</span>
+              <span class="offering-name">Prem</span>
+            </button>
+            <button class="offering-btn" type="button" data-offering="mangal">
+              <span class="offering-icon">🌼</span>
+              <span class="offering-name">Mangal</span>
+            </button>
+            <button class="offering-btn" type="button" data-offering="roshni">
+              <span class="offering-icon">🪔</span>
+              <span class="offering-name">Roshni</span>
+            </button>
+            <button class="offering-btn" type="button" data-offering="samriddhi">
+              <span class="offering-icon">✨</span>
+              <span class="offering-name">Samriddhi</span>
+            </button>
+          </div>
+
+          <p id="offeringNote" class="offering-note" aria-live="polite">
+            Tap any sacred offering above to shower blessings
+          </p>
+
+          <form id="wishForm" class="wish-bar">
+            <input
+              id="wishInput"
+              type="text"
+              maxlength="220"
+              placeholder="Write a wish for Kirti &amp; Atul…"
+              aria-label="Write a wish for Kirti and Atul"
+            />
+            <button type="submit" class="wish-send">Send on WhatsApp</button>
+          </form>
+        </div>
+
+        <div class="ghat-action">
+          <button id="lightDiyaBtn" class="diya-hold-btn" type="button">
+            <span>🪔</span> Hold to light a diya
+          </button>
+          <p class="diya-hint">It will drift across the river</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENE 8: Venue, Map & Footer -->
+    <section id="scene-venue" class="scene scene--venue" aria-label="Where we celebrate">
+      <div class="stage stage--ivory">
+        <img
+          id="scene8BgImg"
+          src="assets/images/scene8-venue.jpg?v=3"
+          alt="Ivory parchment framed by pale blue Mughal lattice borders and watercolor roses"
+          class="stage-bg"
+        />
+
+        <div class="venue-content rv-fade">
+          <p class="venue-eyebrow">Celebrate With Us</p>
+          <h2 class="venue-heading">Where We Celebrate</h2>
+          <p class="venue-title">Singhasan Banquet Hall</p>
+          <p class="venue-address">
+            Tilyar Road, Baba Mastnath Nagar,<br />
+            Rohtak, Haryana — 124021
+          </p>
+
+          <div class="map-frame">
+            <iframe
+              title="Singhasan Banquet Hall and Lawn, Rohtak on Google Maps"
+              src="https://maps.google.com/maps?q=Singhasan+Banquet+Hall+and+Lawn,+Rohtak,+Haryana&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <a
+            class="way-cta"
+            href="https://share.google/lRd9sNuldDKcqXlQr"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>Way to the Celebration</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <footer class="site-footer">
+            <p class="footer-names">Kirti &amp; Atul · 9th February 2027</p>
+            <p class="footer-rsvp">RSVP: All Sindhu Family</p>
+          </footer>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
